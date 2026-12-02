@@ -2,7 +2,7 @@
 title: "Does the Candidate Pool Limit an LLM Reranker? A Development Study on FAR-Trans"
 ---
 
-**Author:** Bui Duc Trung · **Team:** none (individual work, no registered project team) · **Repository:** [REPO URL] · **Experiment commit:** [COMMIT]
+**Author:** Bui Duc Trung · **Team:** none (individual work, no registered project team) · **Repository:** github.com/Qwidji/far-trans-hw3 · **Experiment commit:** `339e35a`
 **Course:** LLM4Rec (GSB), Homework 3 — *development results, not official benchmark scores.*
 
 ## Abstract
