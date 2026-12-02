@@ -1,0 +1,20 @@
+{
+ "cbf": {
+  "nonempty_users": 11,
+  "truth_items": 18,
+  "truth_in_pool": 6,
+  "truth_in_first10": 5,
+  "users_with_any_truth_in_pool": 6,
+  "mean_first10_ndcg_all100": 0.020100011736078574,
+  "mean_oracle_ndcg_all100": 0.04915749606264272
+ },
+ "recency": {
+  "nonempty_users": 11,
+  "truth_items": 18,
+  "truth_in_pool": 13,
+  "truth_in_first10": 8,
+  "users_with_any_truth_in_pool": 7,
+  "mean_first10_ndcg_all100": 0.023952399926046742,
+  "mean_oracle_ndcg_all100": 0.06613147192765459
+ }
+}

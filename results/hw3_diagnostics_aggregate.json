@@ -1,0 +1,80 @@
+{
+ "B_recency": {
+  "label": "LLMRank, recency pool (our change)",
+  "invalid": 10,
+  "parse_repaired": 0,
+  "invalid_errors": [
+   "Duplicate ISINs",
+   "ISIN outside candidate set"
+  ],
+  "valid_users": 90,
+  "valid_identical_to_initial_order": 0,
+  "valid_same_set_as_initial_top10": 2,
+  "valid_only_mean_llmrank": 0.020175438080182795,
+  "valid_only_mean_control": 0.016866940858518052,
+  "presented_position_of_picks_median": 11.0,
+  "share_picks_from_presented_top10": 0.4677777777777778,
+  "mean_picks_in_history": 2.977777777777778,
+  "nonempty_better/same/worse": [
+   4,
+   7,
+   0
+  ],
+  "new_call_seconds_total": 1938.669497331004,
+  "new_call_seconds_mean": 20.407047340326358,
+  "new_calls": 95,
+  "input_tokens_mean": 5194.63,
+  "timing": {
+   "data_prep": 3.707519124999635,
+   "model_load": 4.026091499999893,
+   "recommendation_generation_wall": 1942.2413011249992
+  },
+  "model": {
+   "model": "Qwen/Qwen3-1.7B",
+   "resolved_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+   "device": "mlx-metal",
+   "dtype": "bfloat16",
+   "torch_version": null,
+   "transformers_version": null
+  }
+ },
+ "C_recency_shuffled": {
+  "label": "LLMRank, recency pool, shuffled presentation (ablation)",
+  "invalid": 8,
+  "parse_repaired": 0,
+  "invalid_errors": [
+   "Duplicate ISINs",
+   "ISIN outside candidate set"
+  ],
+  "valid_users": 92,
+  "valid_identical_to_initial_order": 0,
+  "valid_same_set_as_initial_top10": 0,
+  "valid_only_mean_llmrank": 0.009762085287218883,
+  "valid_only_mean_control": 0.016500268231158962,
+  "presented_position_of_picks_median": 19.0,
+  "share_picks_from_presented_top10": 0.3239130434782609,
+  "mean_picks_in_history": 2.369565217391304,
+  "nonempty_better/same/worse": [
+   1,
+   7,
+   3
+  ],
+  "new_call_seconds_total": 1965.5465142090052,
+  "new_call_seconds_mean": 20.689963307463213,
+  "new_calls": 95,
+  "input_tokens_mean": 5194.63,
+  "timing": {
+   "data_prep": 3.7704056250004214,
+   "model_load": 4.110279500000615,
+   "recommendation_generation_wall": 1970.10523775
+  },
+  "model": {
+   "model": "Qwen/Qwen3-1.7B",
+   "resolved_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+   "device": "mlx-metal",
+   "dtype": "bfloat16",
+   "torch_version": null,
+   "transformers_version": null
+  }
+ }
+}

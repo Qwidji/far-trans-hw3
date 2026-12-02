@@ -1,0 +1,48 @@
+{
+ "settings": {
+  "data_dir": "data/FAR-Trans",
+  "output_dir": "outputs/C_recency_shuffled",
+  "pool": "recency",
+  "shuffle_seed": 42,
+  "max_users": 100,
+  "candidate_count": 50,
+  "history_events": 15,
+  "model": "Qwen/Qwen3-1.7B",
+  "revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "mlx",
+  "mlx_path": "/Users/qwidji/Library/Application Support/Claude/scratch-workspaces/58afd917-8eb4-4f02-b876-e0d4508f3026/162c6abc-2a5e-48dc-abcc-453c49f98db6/scratch-2026-12-02-c37dd6/models/qwen3-1.7b-mlx-bf16",
+  "dtype": "bf16",
+  "on_invalid": "fallback",
+  "prepare_only": false,
+  "starter_dir": "/Users/qwidji/Library/Application Support/Claude/scratch-workspaces/58afd917-8eb4-4f02-b876-e0d4508f3026/162c6abc-2a5e-48dc-abcc-453c49f98db6/scratch-2026-12-02-c37dd6/RecSys-LLMs/project/far-trans",
+  "cutoff": "2021-06-01",
+  "horizon_days": 30
+ },
+ "timing_seconds": {
+  "data_prep": 3.7704056250004214,
+  "model_load": 4.110279500000615,
+  "recommendation_generation_wall": 1970.10523775
+ },
+ "ranker_metadata": {
+  "model": "Qwen/Qwen3-1.7B",
+  "requested_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "resolved_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "device": "mlx-metal",
+  "dtype": "bfloat16",
+  "backend": "mlx_lm 0.32.2",
+  "mlx_version": "0.32.5",
+  "local_weights": "/Users/qwidji/Library/Application Support/Claude/scratch-workspaces/58afd917-8eb4-4f02-b876-e0d4508f3026/162c6abc-2a5e-48dc-abcc-453c49f98db6/scratch-2026-12-02-c37dd6/models/qwen3-1.7b-mlx-bf16",
+  "do_sample": false,
+  "thinking": false,
+  "context_limit": 8192,
+  "cache_hits": 5,
+  "new_calls": 95,
+  "raw_invalid_count": 8,
+  "parse_repair_count": 0,
+  "shuffle_seed": 42,
+  "history_events": 15,
+  "adaptation": "sequential_recency_only",
+  "response_log": "final_responses.jsonl",
+  "history_log": "ranker_responses.jsonl"
+ }
+}
